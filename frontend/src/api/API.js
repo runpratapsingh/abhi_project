@@ -1,9 +1,8 @@
+export const AUTH_API = "https://abhi-project-seven.vercel.app/api/auth";
 
+export const ADMIN_API = "https://abhi-project-seven.vercel.app/api/admin";
 
-export const AUTH_API='http://localhost:8081/api/auth'
+export const SHOP_API = "https://abhi-project-seven.vercel.app/api/shop";
 
-export const ADMIN_API='http://localhost:8081/api/admin'
-
-export const SHOP_API='http://localhost:8081/api/shop'
-
-export const FEATURE_API='http://localhost:8081/api/comman/feature'
+export const FEATURE_API =
+  "https://abhi-project-seven.vercel.app/api/comman/feature";
